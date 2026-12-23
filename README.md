@@ -1,12 +1,14 @@
+<h1 align="center">XoRLiO</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/XoRLiO/XoRLiO/main/assets/banner.svg" alt="XoRLiO — PC Game Trainers, Cheat Engine Tables & Lua Plugins" width="100%" />
+  <strong>PC Game Trainers · Cheat Engine Tables · Lua Plugins · Reverse Engineering Tools</strong>
 </p>
 
 <p align="center">
-  <a href="https://xorlio.net/"><img src="https://img.shields.io/badge/Website-xorlio.net-d91c34?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website xorlio.net" /></a>
-  <a href="https://github.com/XoRLiO/game-trainers"><img src="https://img.shields.io/badge/Catalog-7%20Trainers%20(%2B173%20Options)-18181f?style=for-the-badge&logo=github&logoColor=ff5668" alt="Trainer Catalog" /></a>
-  <a href="https://www.patreon.com/XoRLiO"><img src="https://img.shields.io/badge/Patreon-Support%20XoRLiO-ff424d?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" /></a>
-  <a href="https://xorlio.net/about/"><img src="https://img.shields.io/badge/Focus-Offline%20Single--Player-26141b?style=for-the-badge" alt="Offline Single-Player Only" /></a>
+  <a href="https://xorlio.net/"><img src="https://img.shields.io/badge/Website-xorlio.net-d91c34?style=flat-square&logo=googlechrome&logoColor=white" alt="Website xorlio.net" /></a>
+  <a href="https://github.com/XoRLiO/game-trainers"><img src="https://img.shields.io/badge/Trainers-7%20Releases%20(%2B173)-18181f?style=flat-square&logo=github&logoColor=ff5668" alt="Trainer Catalog" /></a>
+  <a href="https://www.patreon.com/XoRLiO"><img src="https://img.shields.io/badge/Patreon-Support-ff424d?style=flat-square&logo=patreon&logoColor=white" alt="Patreon" /></a>
+  <img src="https://img.shields.io/badge/Focus-Offline%20Single--Player-26141b?style=flat-square" alt="Offline Single-Player" />
 </p>
 
 ---
